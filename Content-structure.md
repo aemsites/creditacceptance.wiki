@@ -1,4 +1,6 @@
 [content_Structure.pdf](https://github.com/user-attachments/files/18353406/content_Structure.pdf)
+
+
 •	[Home](https://www.creditacceptance.com/)
 	•	About
 	◦	[About Us](https://www.creditacceptance.com/about)
