@@ -6,3 +6,6 @@ I am proposing the following hierarchy:
 * H2 for on-page section headings, maybe sidebar headings too?
 * H3 for the headings used within blocks such as cards, carousel slides, columns, etc
 * H4 for sub headings on those same blocks
+
+
+Eg; In homepage, we are changing h3 to h2 and h4 to h3 from the current site.
